@@ -251,7 +251,7 @@
                     <div class="skills__item-icon">
                         <img src="icons/skills/html5.svg" alt="HTML5">
                     </div>
-                    <h4 class="title title_fz14 skills__item-head">HTML5</h4>
+                    <h3 class="title title_fz14 skills__item-head">HTML5</h3>
                     <p class="skills__text">
                         Именно он создает каркас вашего сайта или приложения, а пятая
                         версия позволит мне создавать более SEO-оптимизированную структуру вашего продукта
@@ -261,7 +261,7 @@
                     <div class="skills__item-icon">
                         <img src="icons/skills/css3.svg" alt="CSS3">
                     </div>
-                    <h4 class="title title_fz14 skills__item-head">CSS3</h4>
+                    <h3 class="title title_fz14 skills__item-head">CSS3</h3>
                     <p class="skills__text">
                         Этот язык стилей позволяет мне создавать абсолютно любой внешний вид вашего сайта или
                         приложения. Все ограничивается только вашей фантазией!
@@ -271,7 +271,7 @@
                     <div class="skills__item-icon">
                         <img src="icons/skills/js.svg" alt="Java Script">
                     </div>
-                    <h4 class="title title_fz14 skills__item-head">Java Script</h4>
+                    <h3 class="title title_fz14 skills__item-head">Java Script</h3>
                     <p class="skills__text">
                         Этот язык программирования позволяет оживить все что угодно: слайдеры, окна, подсказки,
                         вкладки, получение данных от сервера и многое другое
@@ -281,7 +281,7 @@
                     <div class="skills__item-icon">
                         <img src="icons/skills/jquery.svg" alt="Jquery">
                     </div>
-                    <h4 class="title title_fz14 skills__item-head">Jquery</h4>
+                    <h3 class="title title_fz14 skills__item-head">Jquery</h3>
                     <p class="skills__text">
                         Библиотека Jquery позволит ускорить разработку. Без необходимости интегрировать в проект
                         мы её не будем, но навык работы с ней присутствует
@@ -291,7 +291,7 @@
                     <div class="skills__item-icon">
                         <img src="icons/skills/react.svg" alt="React">
                     </div>
-                    <h4 class="title title_fz14 skills__item-head">React</h4>
+                    <h3 class="title title_fz14 skills__item-head">React</h3>
                     <p class="skills__text">
                         Эта библиотека позволяет создавать web-приложения. Мы можем создать максимально
                         интерактивный продукт именно под ваши цели
@@ -301,7 +301,7 @@
                     <div class="skills__item-icon">
                         <img src="icons/skills/node.js.svg" alt="Node.js">
                     </div>
-                    <h4 class="title title_fz14 skills__item-head">Node.js</h4>
+                    <h3 class="title title_fz14 skills__item-head">Node.js</h3>
                     <p class="skills__text">
                         Эта платформа позволяет создавать бэкенд для вашего продукта - “мозги”, которые будут
                         выполнять действия, которые пользователь не видит
@@ -311,7 +311,7 @@
                     <div class="skills__item-icon">
                         <img src="icons/skills/mongo.db.svg" alt="Mongo.db">
                     </div>
-                    <h4 class="title title_fz14 skills__item-head">Mongo.db</h4>
+                    <h3 class="title title_fz14 skills__item-head">Mongo.db</h3>
                     <p class="skills__text">
                         Это нереляционная база данных, которая будет хранить данные вашего сайта или приложения
                     </p>
@@ -452,11 +452,11 @@
 
                     <form action="#" class="contacts__form">
                         <div class="contacts__input">
-                            <input name="name" id="name" type="text">
+                            <input required name="name" id="name" type="text">
                             <label for="name">Ваше имя</label>
                         </div>
                         <div class="contacts__input">
-                            <input name="email" id="email" type="email">
+                            <input required name="email" id="email" type="email">
                             <label for="email">Ваша почта</label>
                         </div>
                         <div class="contacts__textarea">
@@ -464,8 +464,12 @@
                             <label for="text">Ваше сообщение</label>
                         </div>
 
-                        <div>
+                        <div class="contacts__triggers">
                             <button class="contacts__btn btn">Отправить сообщение</button>
+                            <div class="contacts__policy">
+                                <input required type="checkbox">
+                                <span>Я согласен(а) с <a href="/policy.html" target="_blank" rel="noopener noreferrer">политикой конфиденциальности</a></span>
+                            </div>
                         </div>
                     </form>
                 </div>

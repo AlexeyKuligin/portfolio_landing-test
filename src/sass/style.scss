@@ -4,18 +4,6 @@
 @import "base/variables";
 @import "base/mixins";
 
-@import "blocks/promo";
-@import "blocks/title";
-@import "blocks/button";
-@import "blocks/sidepanel";
-@import "blocks/menu";
-@import "blocks/about";
-@import "blocks/resume";
-@import "blocks/skills";
-@import "blocks/portfolio";
-@import "blocks/price";
-@import "blocks/contacts";
-
 * {
     font-family: 'Poppins', sans-serif;
     margin: 0;
@@ -23,7 +11,7 @@
 }
 
 p {
-    margin-bottom: 0;
+    margin: 0;
 }
 
 .container {
@@ -37,3 +25,16 @@ p {
     background-color: $main-color;
     margin: 25px auto 0 auto;
 }
+
+@import "blocks/promo";
+@import "blocks/title";
+@import "blocks/button";
+@import "blocks/sidepanel";
+@import "blocks/menu";
+@import "blocks/about";
+@import "blocks/resume";
+@import "blocks/skills";
+@import "blocks/portfolio";
+@import "blocks/price";
+@import "blocks/contacts";
+@import "blocks/media";
